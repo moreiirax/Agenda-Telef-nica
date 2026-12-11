@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="Agenda.Application/Agenda.Application.csproj" />
+  <Project Path="Agenda.Domain/Agenda.Domain.csproj" />
+  <Project Path="Agenda.Infraestrutura/Agenda.Infrastructure.csproj" />
+  <Project Path="Agenda.UI2/Agenda.UI.csproj" />
+</Solution>

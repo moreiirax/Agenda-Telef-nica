@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "mywwtHi2t3I=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\miguel.amsilva2\\source\\repos\\Agenda\\Agenda.UI2\\Agenda.UI.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\miguel.amsilva2\\.nuget\\packages\\guna.ui2.winforms\\2.0.5.1\\guna.ui2.winforms.2.0.5.1.nupkg.sha512",
+    "C:\\Users\\miguel.amsilva2\\.nuget\\packages\\system.management\\10.0.14\\system.management.10.0.14.nupkg.sha512"
+  ],
+  "logs": []
+}
